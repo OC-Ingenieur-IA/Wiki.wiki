@@ -37,3 +37,6 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
 * On aimerait bien connaitre les gens des autres promos DATA !!!
    * d'ailleurs, on aimerait bien avoir de la DATA sur les participations aux parcours DATA 👍 
 
+* Quelles ressources complémentaires
+  * https://rufinv.github.io/Intro2AI-class/
+  * https://rufinv.github.io/Intro2AI-advanced-class/
