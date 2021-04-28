@@ -23,6 +23,7 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
       * https://www.coursera.org/learn/neural-networks-deep-learning/home/welcome
    * à voir aussi : 
       * https://www.youtube.com/watch?v=IIxbNn2ucG0
+   * pour ceux qui ont des machines pas assez puissantes, ouvrez un compte Google Collab (11€ / mois) qui vous offre plein de RAM et de GPU.
 
 * Discussion sur le Wiki (https://github.com/OC-Ingenieur-IA/Wiki) :
    * Le Wiki ne "doit pas" être un lieu de partage de solutions toutes faites pour les projets
