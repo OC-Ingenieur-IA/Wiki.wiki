@@ -11,6 +11,7 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
 
 * Présentation de chacun 
 * Partage d'informations sur les blocages de chacun
+   * discussion sur les diverses façons d'arriver sur ce parcours (avec ou sans alternance, avec ou sans les tests, avec ou sans la vidéo de présentation)
 
 * Infos sur les ressources que chacun utilise
    * aller voir les Webinaires dans la base de connaissances du Workplace !
@@ -18,6 +19,8 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
    * pour faire des dashboards : 
       * https://anaconda.cloud/tutorials/deeply-interactive-dashboards-from-python
       * https://openclassrooms.com/fr/courses/4525361-realisez-un-dashboard-avec-tableau 
+   * pour les réseaux de neurones : 
+      * https://www.coursera.org/learn/neural-networks-deep-learning/home/welcome
 
 * Discussion sur le Wiki (https://github.com/OC-Ingenieur-IA/Wiki) :
    * Le Wiki ne "doit pas" être un lieu de partage de solutions toutes faites pour les projets
@@ -28,5 +31,6 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
       * Cindy GS (DS-P6) gère le Discord DATA
       * Qui est admin sur Github?
 
-* On aimerait bien connaitre les gens des autres promos DATA
+* On aimerait bien connaitre les gens des autres promos DATA !!!
+   * d'ailleurs, on aimerait bien avoir de la DATA sur les participations aux parcours DATA 👍 
 
