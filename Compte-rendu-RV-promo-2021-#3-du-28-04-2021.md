@@ -2,7 +2,9 @@
 
 
 Lien Visio : https://meet.jit.si/apero-visioetudiantsIA 
+
 Date : 2021-04-28 18:00:00
+
 Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre Sylvain (P6)
 
 ### Sujets de discussion
