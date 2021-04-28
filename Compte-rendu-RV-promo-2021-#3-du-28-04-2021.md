@@ -21,6 +21,8 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
       * https://openclassrooms.com/fr/courses/4525361-realisez-un-dashboard-avec-tableau 
    * pour les réseaux de neurones : 
       * https://www.coursera.org/learn/neural-networks-deep-learning/home/welcome
+   * à voir aussi : 
+      * https://www.youtube.com/watch?v=IIxbNn2ucG0
 
 * Discussion sur le Wiki (https://github.com/OC-Ingenieur-IA/Wiki) :
    * Le Wiki ne "doit pas" être un lieu de partage de solutions toutes faites pour les projets
