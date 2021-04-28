@@ -13,6 +13,9 @@ Présents : Alan (P7) , Joan (P7), Laurane (P2), Laury (P3), Olga (P5), Pierre S
 * Infos sur les ressources que chacun utilise
    * aller voir les Webinaires dans la base de connaissances du Workplace !
    * pour les projets 7 et 8, aller voir https://docs.google.com/document/d/1pr_I9OYMYsXsA2Ty0Oj2VqNtXG8toLwDTu3ys2t5dfQ/edit#
+   * pour faire des dashboards : 
+      * https://anaconda.cloud/tutorials/deeply-interactive-dashboards-from-python
+      * https://openclassrooms.com/fr/courses/4525361-realisez-un-dashboard-avec-tableau 
 
 * Discussion sur le Wiki (https://github.com/OC-Ingenieur-IA/Wiki) :
    * Le Wiki ne "doit pas" être un lieu de partage de solutions toutes faites pour les projets
