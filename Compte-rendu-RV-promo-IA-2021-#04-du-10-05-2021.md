@@ -40,31 +40,36 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
     * depuis 2016, de gros succès industrialisables de l'IA (Deep Mind, etc)
 
 * En ce moment beaucoup d'investissement sur l'IA
-    * Il y a des domaines de l'IA qui se pérennisent (médical, commercial etc)
+    * Il y a des domaines de l'IA qui se pérennisent (médical, commercial , sécurité et IA etc)
     * En Europe, la donnée appartient à son fournisseur. Dans d'autres pays (Chine par ex), la donnée appartient à l'état. Aux states, la data appartient à la plateforme qui l'héberge. Avec ces différents modèles la R&D et les investissements se font différemment.
+    * : un domaine qu
+    * Il y a des applications (ex : antispam)
 
 * Techniques de travail 
     * Donner du temps à chaque tâche, trouver un équilibre entre passer bcp de temps sur 1 tâche et changer souvent d'activité.
 
 * Important pour un data scientist
     * Importance du SQL. OC ne met pas trop l'accent sur ce langage, mais sa compréhension est vitale pour maitriser les notions de data science.
-    * Aller voir la chaine DeepLearningAI sur Youtube qui permet d'approfondir bcp de notions
+    * Aller voir la chaine DeepLearningAI (https://www.youtube.com/watch?v=CS4cs9xVecg&list=PLpFsSf5Dm-pd5d3rjNtIXUHT-v7bdaEIe) sur Youtube qui permet d'approfondir bcp de notions
     * La chaine MachineLearnia est en train de sortir des contenus en Deep Learning.
 
 * Quels sont les écueils de l'IA, vers quoi ne faut il pas aller?
     * Garder en tête que l'IA est un outil.
     * En Fce il y a bcp de règlementations
         *  RGPD
-        *  Charte intelligence artificielle algorithmes
+        *  Charte intelligence artificielle algorithmes : https://www.assemblee-nationale.fr/dyn/15/dossiers/charte_intelligence_artificielle_algorithmes
 
 * "L'IA n'existe pas vraiment" 
     * c'est beaucoup de l'application de fonctions d'optimisation de coûts
+    * Voir le livre "L'intelligence Artificielle n'existe pas" (Luc ?)
+    * Voir le livre "Rebooting AI"
+
+* L'activité de Youtubeur
+    * Donner des cours oblige à structurer mes compétences
+    * Parler seul devant une caméra n'est pas évident
+    * Logiciels : suite Adobe Indesign + Illustrator + Première Pro et After-effect
 
 
-Tartiflette
-https://www.youtube.com/watch?v=CS4cs9xVecg&list=PLpFsSf5Dm-pd5d3rjNtIXUHT-v7bdaEIe
-19:33
-Serge
-https://www.assemblee-nationale.fr/dyn/15/dossiers/charte_intelligence_artificielle_algorithmes
-Sur le sujet il me semble qu'il y a 
-https://www.ted.com/talks/anna_choury_les_lecons_de_l_intelligence_artificielle/up-next
+### Autres liens utiles
+
+* https://www.ted.com/talks/anna_choury_les_lecons_de_l_intelligence_artificielle/up-next
