@@ -20,4 +20,11 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
 * "La sensation d'être un gros gruyère" pour les nouveaux apprenants : est-ce le fait de la formation, ou une chose liée au domaine de l'IA? 
 * OC et les autres parcours MOOCs : le parcours ingé IA est assez long. Objectif devenir un spécialiste polyvalent. L'accompagnement par un professionel du domaine est essentiel. Par opposition, sur Coursera on approfondit énormément chaque notion théorique (par ex le cours de Andrew Ng sur les réseaux de neurones : on apprend à les programmer from scratch). Udacity fait des bons cours mais très chers. 
 * Les mentors co-construisent-ils les projets? Pas tous!
+** data analyst, niveau bac+4
+** data analyst, niveau bac+4
+* AI winter : 
+** promesses pas au RV dans les années 70-80
+** depuis 2016, de gros succès industrialisables de l'IA (Deep Mind, etc)
+* 
 
+** peu de différences entre les parcours Data Scientist et Ingénieur IA
