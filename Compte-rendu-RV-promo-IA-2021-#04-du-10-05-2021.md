@@ -61,3 +61,10 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
     * c'est beaucoup de l'application de fonctions d'optimisation de coûts
 
 
+Tartiflette
+https://www.youtube.com/watch?v=CS4cs9xVecg&list=PLpFsSf5Dm-pd5d3rjNtIXUHT-v7bdaEIe
+19:33
+Serge
+https://www.assemblee-nationale.fr/dyn/15/dossiers/charte_intelligence_artificielle_algorithmes
+Sur le sujet il me semble qu'il y a 
+https://www.ted.com/talks/anna_choury_les_lecons_de_l_intelligence_artificielle/up-next
