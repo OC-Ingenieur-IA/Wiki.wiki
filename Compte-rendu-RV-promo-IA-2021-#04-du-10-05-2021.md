@@ -61,7 +61,7 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
 
 * "L'IA n'existe pas vraiment" 
     * c'est beaucoup de l'application de fonctions d'optimisation de coûts
-    * Voir le livre "L'intelligence Artificielle n'existe pas" (Luc ?)
+    * Voir le livre "L'intelligence Artificielle n'existe pas" (Luc Julia)
     * Voir le livre "Rebooting AI"
 
 * L'activité de Youtubeur
@@ -70,6 +70,9 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
     * Logiciels : suite Adobe Indesign + Illustrator + Première Pro et After-effect
 
 
+* Le mot de la fin : c'est vraiment passionnant et gratifiant de voir les projets se réaliser 
+
 ### Autres liens utiles
 
 * https://www.ted.com/talks/anna_choury_les_lecons_de_l_intelligence_artificielle/up-next
+* Aller voir le groupe Meetup : Lille-Big-Data-and-Machine-Learning-Meetup
