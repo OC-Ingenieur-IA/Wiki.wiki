@@ -6,7 +6,7 @@ Lien Visio : https://meet.jit.si/apero-visioetudiantsIA
 Date : 2021-04-28 18:00:00
 
 Présents : Morgan Gautherot (Mentor)
-Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), Joan (P7), Laurane (P2), Helmi (P6), et Tristan (P3)
+Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), Joan (P7), Laurane (P2), Helmi (P6), et Tristan (P3) + Pixel le chat (P3)
 
 ### Sujets de discussion
 
