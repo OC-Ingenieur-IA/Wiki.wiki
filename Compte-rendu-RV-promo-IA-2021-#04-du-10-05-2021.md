@@ -21,19 +21,43 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
 
 * "La sensation d'être un gros gruyère" pour les nouveaux apprenants : est-ce le fait de la formation, ou une chose liée au domaine de l'IA? 
 
-* OC et les autres parcours MOOCs : le parcours ingé IA est assez long. Objectif devenir un spécialiste polyvalent. L'accompagnement par un professionel du domaine est essentiel. Par opposition, sur Coursera on approfondit énormément chaque notion théorique (par ex le cours de Andrew Ng sur les réseaux de neurones : on apprend à les programmer from scratch). Udacity fait des bons cours mais très chers. 
+* OC et les autres parcours MOOCs : 
+    * le parcours ingé IA est assez long. Objectif devenir un spécialiste polyvalent. 
+    * L'accompagnement par un professionel du domaine est essentiel. 
+    * Par opposition, sur Coursera on approfondit énormément chaque notion théorique (par ex le cours de Andrew Ng sur les réseaux de neurones : on apprend à les programmer from scratch). 
+    * Udacity fait des bons cours mais très chers. 
+
+* Le cas de l'alternance : comment planifier les temps OC par rapport aux temps en entreprise? 
+    * Faire un peu tous les jours permet de soulager l'effort de changer de charge mentale
 
 * Les mentors co-construisent-ils les projets? Pas tous!
     * Data Analyst, niveau bac+4
     * autres parcours data, niveau bac+5 : généralement employés comme Data Scientists
+    * peu de différences entre les parcours Data Scientist et Ingénieur IA
 
 * AI winter : 
     * promesses pas au RV dans les années 70-80
     * depuis 2016, de gros succès industrialisables de l'IA (Deep Mind, etc)
 
 * En ce moment beaucoup d'investissement sur l'IA
- * Il y a des domaines de l'IA qui se pérennisent (médical, commercial etc)
- * En Europe, la donnée appartient à son fournisseur. Dans d'autres pays (Chine par ex), la donnée appartient à l'état. Aux states, la data appartient à la plateforme qui l'héberge. Avec ces différents modèles la R&D et les investissements se font différemment.
+    * Il y a des domaines de l'IA qui se pérennisent (médical, commercial etc)
+    * En Europe, la donnée appartient à son fournisseur. Dans d'autres pays (Chine par ex), la donnée appartient à l'état. Aux states, la data appartient à la plateforme qui l'héberge. Avec ces différents modèles la R&D et les investissements se font différemment.
+
+* Techniques de travail 
+    * Donner du temps à chaque tâche, trouver un équilibre entre passer bcp de temps sur 1 tâche et changer souvent d'activité.
+
+* Important pour un data scientist
+    * Importance du SQL. OC ne met pas trop l'accent sur ce langage, mais sa compréhension est vitale pour maitriser les notions de data science.
+    * Aller voir la chaine DeepLearningAI sur Youtube qui permet d'approfondir bcp de notions
+    * La chaine MachineLearnia est en train de sortir des contenus en Deep Learning.
+
+* Quels sont les écueils de l'IA, vers quoi ne faut il pas aller?
+    * Garder en tête que l'IA est un outil.
+    * En Fce il y a bcp de règlementations
+        *  RGPD
+        *  Charte intelligence artificielle algorithmes
+
+* "L'IA n'existe pas vraiment" 
+    * c'est beaucoup de l'application de fonctions d'optimisation de coûts
 
 
-** peu de différences entre les parcours Data Scientist et Ingénieur IA
