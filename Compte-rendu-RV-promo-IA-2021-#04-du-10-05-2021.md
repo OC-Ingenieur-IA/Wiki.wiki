@@ -74,5 +74,6 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
 
 ### Autres liens utiles
 
+* montage vidéo : https://www.blackmagicdesign.com/products/davinciresolve/?gclid=Cj0KCQjws-OEBhCkARIsAPhOkIZdjiok6B8kjxGkOjS3o4VxfDgbIGIEttQV7nL4SIznEeaRSbRSyc0aAi7bEALw_wcB
 * https://www.ted.com/talks/anna_choury_les_lecons_de_l_intelligence_artificielle/up-next
 * Aller voir le groupe Meetup : Lille-Big-Data-and-Machine-Learning-Meetup : https://www.meetup.com/fr-FR/Lille-Big-Data-and-Machine-Learning-Meetup/
