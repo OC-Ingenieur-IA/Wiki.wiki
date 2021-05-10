@@ -6,10 +6,18 @@ Lien Visio : https://meet.jit.si/apero-visioetudiantsIA
 Date : 2021-04-28 18:00:00
 
 Présents : Morgan Gautherot (Mentor)
-Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), Joan (P7),  et Tristan (P3)
+Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), Joan (P7), Laurane (P2), et Tristan (P3)
 
 ### Sujets de discussion
 
 * Présentation de chacun 
 * Interview de Morgan Gautherot, Ingénieur Data Scientist, mentor OC, prof en écoles et universités, auteur de contenus vidéo sur la chaine Youtube AIforyou, et ... bientôt chercheur en IA pour l'imagerie médicale
+
+### Quelques notes sur nos échanges
+
+* Quelques conseils pour éviter de perdre du temps à "trop approfondir" des notions : nos mentors sont là pour nous aider à voir ce qu'il faut approfondir pour réussir les projets
+* Avec un parcours OC, on ne devient pas expert du domaine, mais compétent et polyvalent avec une vision globale du domaine et une capacité à aller chercher l'information
+* "La sensation d'être un gros gruyère" pour les nouveaux apprenants : est-ce le fait de la formation, ou une chose liée au domaine de l'IA? 
+* OC et les autres parcours MOOCs : le parcours ingé IA est assez long. Objectif devenir un spécialiste polyvalent. L'accompagnement par un professionel du domaine est essentiel. Par opposition, sur Coursera on approfondit énormément chaque notion théorique (par ex le cours de Andrew Ng sur les réseaux de neurones : on apprend à les programmer from scratch). Udacity fait des bons cours mais très chers. 
+* Les mentors co-construisent-ils les projets? Pas tous!
 
