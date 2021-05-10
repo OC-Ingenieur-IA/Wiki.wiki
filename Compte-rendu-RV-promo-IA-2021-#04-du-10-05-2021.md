@@ -62,7 +62,7 @@ Abdess (P3), Serge (P7), Stéphane (P4), Nicolas (P), Laury (P3), Olivier (P4), 
 * "L'IA n'existe pas vraiment" 
     * c'est beaucoup de l'application de fonctions d'optimisation de coûts
     * Voir le livre "L'intelligence Artificielle n'existe pas" (Luc Julia)
-    * Voir le livre "Rebooting AI"
+    * Voir le livre "Rebooting AI" Auteur Gary Marcus (Author), Ernest Davis (Author), Kaleo Griffith (Narrator), Random House Audio (Publisher)
 
 * L'activité de Youtubeur
     * Donner des cours oblige à structurer mes compétences
