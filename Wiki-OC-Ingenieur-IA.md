@@ -1,4 +1,4 @@
-# Welcome to the Wiki wiki!
+# Welcome to the Wiki wiki du parcours OC-Ingenieur-IA!
 
 ## Comptes rendus des RVs de promo
 * [Compte rendu du 28/04/2021](https://github.com/OC-Ingenieur-IA/Wiki/wiki/Compte-rendu-RV-promo-2021-%233-du-28-04-2021)
