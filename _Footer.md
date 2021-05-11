@@ -1,0 +1,1 @@
+FAQ : [Foire aux questions](https://github.com/OC-Ingenieur-IA/Wiki/wiki/FAQ)
